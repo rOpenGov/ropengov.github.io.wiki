@@ -1,1 +1,12 @@
-Welcome to the ropengov.github.io wiki!
+This wiki includes various instructions for developing the blog and contributing content to it.
+
+## Development
+
+1. Setting up the development environment
+1. Running the site locally
+1. Deploying the site to `ropengov.github.io`
+
+## Content
+
+1. Writing a blog post
+1. Creating a new static page
