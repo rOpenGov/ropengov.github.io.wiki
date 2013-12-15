@@ -10,7 +10,7 @@ rake site:run_dev
 
 This will set `site.url` to http://localhost:4000. Jekyll is also run using switch `--watch`. 
 
-### 2. Run Jekyll using productions configuration
+### 2. Run Jekyll using production configuration
 
 You can run Jekyll in production configuration (is it will be on GitHub) locally by:
 
