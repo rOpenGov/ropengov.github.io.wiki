@@ -13,7 +13,7 @@ cd ropengov.github.io
 git checkout jekyll-incorporated
 ```
 1. Add/edit content.
-1. Once the additions/edits are done, deploy the changes using a custom Rakefile (**NOTE: this will overwrite everything in `master`-branch and all changes done manually to `master` will be lost)**:
+1. Once the additions/edits are done, [[deploy the site|Deploying the site to GitHub pages (ropengov.github.io)]] using a custom Rakefile (**NOTE: this will overwrite everything in `master`-branch and all changes done manually to `master` will be lost)**:
 ```
 rake site:publish
 ```
