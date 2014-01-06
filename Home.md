@@ -8,6 +8,10 @@ This wiki includes various instructions for developing the blog and contributing
 git clone git@github.com:rOpenGov/ropengov.github.io.git
 cd ropengov.github.io
 ```
+1. Install dependencies:
+```
+bundle install
+```
 1. Checkout the development branch:
 ```
 git checkout jekyll-incorporated
