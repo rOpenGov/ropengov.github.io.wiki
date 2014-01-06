@@ -21,7 +21,7 @@ rake site:publish
 ```
 # If you have new untracked files
 git add [NEW FILES]
-git commit -am "[COMMIT MESSAGE]"
+git commit -am "COMMIT MESSAGE"
 git push
 ```
 
