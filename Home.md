@@ -2,9 +2,9 @@ This wiki includes various instructions for developing the blog and contributing
 
 ## Development
 
-1. Setting up the development environment
+1. [[Setting up the development environment]]
 1. [[Running the site locally]]
-1. Deploying the site to `ropengov.github.io`
+1. [[Deploying the site to GitHub pages (ropengov.github.io)]]
 
 ## Content
 
