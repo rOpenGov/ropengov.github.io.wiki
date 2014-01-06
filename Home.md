@@ -1,5 +1,30 @@
 This wiki includes various instructions for developing the blog and contributing content to it.
 
+## Quick-start
+
+1. Set up your [[development environment|Setting up the development environment]].
+1. Clone the website repo:
+```
+git clone git@github.com:rOpenGov/ropengov.github.io.git
+cd ropengov.github.io
+```
+1. Checkout the development branch:
+```
+git checkout jekyll-incorporated
+```
+1. Add/edit content.
+1. Once the additions/edits are done, deploy the changes using a custom Rakefile (**NOTE: this will overwrite everything in `master`-branch and all changes done manually to `master` will be lost)**:
+```
+rake site:publish
+```
+1. Finally, commit your changes to `jekyll-incorporated` and push the changes to origin. This stage is not needed in order to deploy the site, but it is needed for others to see the changes in the source files. 
+```
+# If you have new untracked files
+git add [NEW FILES]
+git commit -am "[COMMIT MESSAGE]"
+git push
+```
+
 ## Development
 
 1. [[Setting up the development environment]]
