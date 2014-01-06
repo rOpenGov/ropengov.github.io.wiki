@@ -17,6 +17,10 @@ git checkout jekyll-incorporated
 bundle install
 ```
 1. Add/edit content.
+1. Test that everything works:
+```
+jekyll serve --watch
+```
 1. Once the additions/edits are done, [[deploy the site|Deploying the site to GitHub pages (ropengov.github.io)]] using a custom Rakefile (**NOTE: this will overwrite everything in `master`-branch and all changes done manually to `master` will be lost)**:
 ```
 rake site:publish
