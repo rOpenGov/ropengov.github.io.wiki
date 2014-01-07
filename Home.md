@@ -21,6 +21,7 @@ bundle install
 ```
 jekyll serve --watch
 ```
+and open your browser at [http://localhost:4000](http://localhost:4000)
 1. Once the additions/edits are done, [[deploy the site|Deploying the site to GitHub pages (ropengov.github.io)]] using a custom Rakefile (**NOTE: this will overwrite everything in `master`-branch and all changes done manually to `master` will be lost)**:
 ```
 rake site:publish
