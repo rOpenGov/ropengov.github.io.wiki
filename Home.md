@@ -44,4 +44,4 @@ git push
 
 1. Writing a blog post
 1. Creating a new static page
-1. Creating a tutorial-page out of a package vignette
+1. [[Creating tutorial-pages out of package vignettes]]
