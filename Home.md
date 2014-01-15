@@ -44,4 +44,4 @@ git push
 
 1. Writing a blog post
 1. Creating a new static page
-1. [[Project functionality]]
+1. [[Projects]]
