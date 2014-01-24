@@ -1,4 +1,10 @@
-This wiki includes various instructions for developing the blog and contributing content to it.
+This wiki includes various instructions for developing the blog and rOpenGov R packages and contributing content.
+
+# rOpenGov R packages
+
+See the [rOpenGov package guidelines](https://github.com/rOpenGov/ropengov.github.io/wiki/rOpenGov-package-guidelines)
+
+# rOpenGov Blog
 
 ## Quick-start
 
