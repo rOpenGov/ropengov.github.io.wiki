@@ -41,3 +41,12 @@ Related material
 -----------------
 
 Related material that is not to be included in the package can be located in the [/inst/](https://github.com/rOpenGov/sorvi/tree/master/inst/extras) folder of the package and excluded from package build with the [.Rbuildignore](https://github.com/rOpenGov/sorvi/blob/master/.Rbuildignore) file in the root directory
+
+
+Network traffic statistics
+----------------------------
+
+Follow the package traffic statistics at your github site. See for instance the traffic analysis for [sorvi](https://github.com/rOpenGov/sorvi/graphs/traffic). We are planning to collect the statistics for all packages in one place soon.
+
+
+
