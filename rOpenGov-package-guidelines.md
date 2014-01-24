@@ -13,18 +13,13 @@ Each R package is organized into its own repository under the [rOpenGov Github o
 1. Use a NAMESPACE instead of exporting all your internal functions 
 1. Follow an R style guide, or use formatR
 1. When calling another function internally, such as optim(), pass all the function options up to the user as options with defaults, rather than hard-coding in a certain choice, such as the method for optimization.
-1. Check the devtools package and wiki for handy developer tools
+1. Check the [Advanced R programming](http://adv-r.had.co.nz/) site for further tips
 
-Related material
------------------
-
-1. Related material that is not to be included in the package can be located in the [/inst/](https://github.com/rOpenGov/sorvi/tree/master/inst/extras) folder of the package and excluded from package build with the [.Rbuildignore](https://github.com/rOpenGov/sorvi/blob/master/.Rbuildignore) file in the root directory
 
 Automated build reports
 --------------------------
 
-1. Generate automated build reports for the package with [Travis](https://travis-ci.org/rOpenGov/sorvi) by adding 
-the [.travis.yml](https://github.com/rOpenGov/sorvi/blob/master/.travis.yml) script in the package root.
+You can generate automated build reports for the package with [Travis](https://travis-ci.org/rOpenGov/sorvi):  add the [.travis.yml](https://github.com/rOpenGov/sorvi/blob/master/.travis.yml) script in your package root, and we will take of the rest. You can then check the build report for your package at https://travis-ci.org/rOpenGov/<yourpackagename>
 
 
 Documentation
@@ -38,6 +33,10 @@ Include working examples in the documentation. These work also as a poor man's u
 Package development workflow
 -----------------------------------
 
-1. We will add more on the rOpenGov package development workflow later. Overall, we follow the [rOpenSci guidelines](https://github.com/ropensci/rOpenSci/wiki/rOpenSci-Workflow-Document) but applied to the rOpenGov site.
+We will add more on the rOpenGov package development workflow later. Overall, we follow the [rOpenSci guidelines](https://github.com/ropensci/rOpenSci/wiki/rOpenSci-Workflow-Document) but applied to the rOpenGov site.
 
 
+Related material
+-----------------
+
+Related material that is not to be included in the package can be located in the [/inst/](https://github.com/rOpenGov/sorvi/tree/master/inst/extras) folder of the package and excluded from package build with the [.Rbuildignore](https://github.com/rOpenGov/sorvi/blob/master/.Rbuildignore) file in the root directory
