@@ -1,8 +1,9 @@
-This page summarizes the recommended style for rOpenGov R packages. New contributors, please read carefully.
+This page summarizes the recommended style for rOpenGov R packages. New contributors, please read carefully. By following these guidelines, the rOpenGov contributors can benefit from automated package build reports, online tutorial pages, and standardized package usage instructions. 
 
 
 
-Package format
+
+Package formatting
 ---------------
 
 Each R package is organized into its own repository under the [rOpenGov Github organization](http://github.com/ropengov). An easy way to get started is to copy an existing package and use it as a template. Below, we use the [sorvi](https://github.com/rOpenGov/sorvi) package as an example.
