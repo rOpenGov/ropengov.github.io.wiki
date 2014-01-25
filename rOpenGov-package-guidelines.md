@@ -8,13 +8,20 @@ Package formatting
 
 Each R package is organized into its own repository under the [rOpenGov Github organization](http://github.com/ropengov). An easy way to get started is to copy an existing package and use it as a template. Below, we use the [sorvi](https://github.com/rOpenGov/sorvi) package as an example.
 
-1. The R package should be located in the [repository root directory](https://github.com/rOpenGov/sorvi) (not in a subdirectory)
+1. The R package should be located in the [repository root directory](https://github.com/rOpenGov/sorvi) (not in a subdirectory) that has the same name than the package itself
 1. Use message() and warning() to communicate with user in your functions. Please do not use print()
 1. Use INCLUDE instead of DEPENDS for packages providing functions you use internally only.
 1. Use a NAMESPACE instead of exporting all your internal functions 
 1. Follow an R style guide, or use formatR
 1. When calling another function internally, such as optim(), pass all the function options up to the user as options with defaults, rather than hard-coding in a certain choice, such as the method for optimization.
 1. Check the [Advanced R programming](http://adv-r.had.co.nz/) site for further tips
+
+
+Use of Github branches
+--------------------------
+
+The master branch should be reserved for tested packages. Validate your package with R build and check before submitting material to the master branch of the package repository. For instance with the sorvi package, we always run [this script](https://github.com/rOpenGov/sorvi/blob/master/inst/extras/build.cran.sh) before pushing changes to the master branch. With a small delay, the build report of your package will be publicly visible also in the [Travis site](https://travis-ci.org/rOpenGov/sorvi) if you have set up the travis scripts (see below).
+
 
 
 Automated build reports
