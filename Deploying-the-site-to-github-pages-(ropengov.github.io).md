@@ -1,4 +1,4 @@
-All the editing of the website is done in branch `jekyll-incorporated`. Note that this is just a regular branch which is not processed by Jekyll when you push it to origin. Only `master`-branch is processed by Jekyll, but **never edit `master` as all the edits to it will be lost upon next deployment**. To deploy changes in `jekyll-incorporated`, run a rake task: 
+All the editing of the website is done in branch `site-development`. Note that this is just a regular branch which is not processed by Jekyll when you push it to origin. Only `master`-branch is processed by Jekyll, but **never edit `master` as all the edits to it will be lost upon next deployment**. To deploy changes in `site-development`, run a rake task: 
 
 ```
 rake site:publish
@@ -15,4 +15,4 @@ This rake task will do the following:
 1. Add git@github.com:ropengov.github.io.git as a remote.
 1. Push all the changes into the `master`-branch of the remote using `--force` switch.
 
-After the deployment, remember also to commit your changes to `jekyll-incorporated` and push those to origin.
+After the deployment, remember also to commit your changes to `site-development` and push those to origin.
