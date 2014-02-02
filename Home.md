@@ -16,7 +16,7 @@ cd ropengov.github.io
 ```
 1. Checkout the development branch:
 ```
-git checkout jekyll-incorporated
+git checkout site-development
 ```
 1. Install dependencies:
 ```
@@ -32,7 +32,7 @@ and by opening your browser at [http://localhost:4000](http://localhost:4000). U
 ```
 rake site:publish
 ```
-1. Finally, commit your changes to `jekyll-incorporated` and push the changes to origin. This stage is not needed in order to deploy the site, but it is needed for others to see the changes in the source files. 
+1. Finally, commit your changes to `site-development` and push the changes to origin. This stage is not needed in order to deploy the site, but it is needed for others to see the changes in the source files. 
 ```
 # If you have new untracked files
 git add [NEW FILES]
