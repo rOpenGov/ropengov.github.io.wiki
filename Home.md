@@ -40,6 +40,13 @@ git commit -am "COMMIT MESSAGE"
 git push
 ```
 
+1. To browse your changes locally at [http://localhost:4000](http://localhost:4000), run
+```
+rake site:run_dev
+```
+
+
+
 ## Development
 
 1. [[Setting up the development environment]]
