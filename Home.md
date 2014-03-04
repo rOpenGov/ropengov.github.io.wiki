@@ -2,7 +2,7 @@ This wiki includes various instructions for developing the blog and rOpenGov R p
 
 # rOpenGov R packages
 
-See the [rOpenGov package guidelines](https://github.com/rOpenGov/ropengov.github.io/wiki/rOpenGov-package-guidelines)
+See the [rOpenGov package guidelines](https://github.com/rOpenGov/guidelines-docs/blob/master/ropengov-guidelines/rOpenGov-package-guidelines.md)
 
 # rOpenGov Blog
 
