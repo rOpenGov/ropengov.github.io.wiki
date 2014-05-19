@@ -4,6 +4,7 @@ This site lists open governmental data sets that are currently lacking R tools.
  * [Finnish open government data listing](https://github.com/louhos/sorvi/wiki/Todo-Datasets)
  * [EuroStat](https://github.com/rOpenGov/statfi/blob/master/vignettes/vignette.md)  
  * [briatte's list of various political science data sets](https://github.com/briatte/srqm/wiki/Data)  
+ * [OpenTED](http://ted.openspending.org/) initiative that aims to make information from the joint European procurement system more easily accessible to journalists and researchers. The project aims to answer such questions as: Who are the biggest suppliers to a local government? What goods and servies are the public bodies in a particular country purchasing? Are anti-corruption procedures being followed correctly?
 
 For further suggestions, do not hesitate to [contact us!](http://ropengov.github.io/contribute/)
 
