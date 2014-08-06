@@ -1,5 +1,6 @@
 This site lists open governmental data sets that are currently lacking R tools. 
 
+ * [Europe Open Data portal](http://open-data.europa.eu/en/data/)
  * [OKFN Data Packages](http://data.okfn.org/data)
  * [European Social Survey (ESS)](http://www.europeansocialsurvey.org/) (some scripts available [here](http://www.r-bloggers.com/analyze-the-european-social-survey-ess-with-r/))
  * [Finnish open government data listing](https://github.com/louhos/sorvi/wiki/Todo-Datasets)
