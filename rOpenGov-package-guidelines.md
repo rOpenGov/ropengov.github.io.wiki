@@ -65,6 +65,10 @@ Include working examples in the documentation. These work also as a poor man's u
 1. Function man pages: preferably by [Roxygen](http://adv-r.had.co.nz/Documenting-functions.html). Include examples in all man pages.
 1. Package documentation and examples (vignette). Use Rmarkdown and add the vignette to [/vignettes/<mypackagename>_tutorial.Rmd](https://github.com/rOpenGov/sorvi/blob/master/vignettes/sorvi_tutorial.Rmd); then the rOpenGov scripts will automatically generate an online tutorial for your package and link it to [rOpenGov website](http://ropengov.github.io/projects/) 
 
+Authorship
+----------------------
+
+The lead author takes care that the co-author and contributors are properly acknowledged. Active developers with responsibilities of parts of the package, or significant input during development, can assume Co-authorship; smaller input can be credited with a Contributor title. The authorship should be listed in at least DESCRIPTION file as: Author Name <ropengov@gmail.com>. Here we can use either the main author's personal email or the closed rOpenGov developer list address. The DESCRIPTION file can optionally have Co-author and Contributor fields. The individual functions in Roxygen docs can list different maintainers per each function, and it is also recommended to list ropengov website as contact point: @author Author Name <author.email@email.it www: http://github.com/ropengov/packagename and also here the author email can be replaced by ropengov@gmail.com. It is advisable to list authorship also elsewhere, for instance in the vignettes and other tutorials.
 
 
 Network traffic statistics
