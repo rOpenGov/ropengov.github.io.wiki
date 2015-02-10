@@ -1,4 +1,4 @@
-This site lists open governmental data sets that are currently lacking R tools. 
+This site lists open governmental data sets that are currently lacking R tools. Also see the [rOpenSci webservice TODO list](https://github.com/ropensci/webservices/wiki/ToDo)
 
  * [Europe Open Data portal](http://open-data.europa.eu/en/data/)
  * [OKFN Data Packages](http://data.okfn.org/data)
