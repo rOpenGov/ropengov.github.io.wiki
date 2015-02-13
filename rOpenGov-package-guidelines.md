@@ -1,14 +1,12 @@
-This page summarizes the recommendations for rOpenGov R packages. To keep it simple, we have very few specific requirements for rOpenGov packages. New contributors, please read carefully. 
-
-By following these guidelines, the rOpenGov contributors can benefit from automated package build reports, online tutorial pages, and standardized package usage instructions. The guidelines are aimed to promote high-quality, well documented, and interoperable software. 
+By following the (few) rOpenGov guidelines you can benefit from automated package build reports, online tutorials, visibility at [rOpenGov site](http://ropengov.github.io/projects/) and the developer community. The guidelines aim to promote high-quality, well documented, and interoperable software. 
 
 
 Package Maintainer Responsibilities
 ------------------------------------------------
 
-Acceptance of packages into rOpenGov brings with it ongoing responsibility for package maintenance. The authors mentioned in the package DESCRIPTION file are requested to:
+Acceptance of packages into rOpenGov comes with responsibility for package maintenance. The authors mentioned in the package DESCRIPTION file are requested to:
 
- * Subscribe to the ropengov-forum mailing list. In addition, we recommend connecting with the community via IRC, Google+, and other [community forums](http://ropengov.github.io/contribute)
+ * Subscribe to the [ropengov-forum](http://ropengov.github.io/contribute) mailing list. In addition, we recommend connecting with the community via [IRC, Google+, and other community forums](http://ropengov.github.io/contribute)
  * Response to feedback from users via the mailing list or Github issues
  * Update the software and documentation as needed  
 
@@ -21,10 +19,16 @@ We recommend following the related package guidelines:
   * [Advanced R programming](http://adv-r.had.co.nz/) site
 
 
+Package hosting
+-----------------
+
+Each rOpenGov R package is organized into its own Github repository. If you want your package listed in [rOpenGov projects](http://ropengov.github.io/projects/), just [send us the link](http://ropengov.github.io/contribute) to your package Github repository and we will add it on the list. The project information will be automatically fetched from the DESCRIPTION file of your package as described in more detail [here](https://github.com/rOpenGov/ropengov.github.io/wiki/Projects). You are also welcome to host the package under the [rOpenGov Github organization](http://github.com/ropengov) ([ask the admins for details](http://ropengov.github.io/contribute)) but this is not required. 
+
+
 Using Github branches
 --------------------------
 
-Each R package is organized into its own repository under the [rOpenGov Github organization](http://github.com/ropengov). Locate the R package in the [repository root directory](https://github.com/rOpenGov/sorvi) (not in a subdirectory). The repository and package name must be identical. An easy way to get started is to copy an existing package and use it as a template. Below, we use the [sorvi](https://github.com/rOpenGov/sorvi) package as an example.  
+Locate the R package in the [repository root directory](https://github.com/rOpenGov/sorvi) (not in a subdirectory). The repository and package name must be identical. Below, we use the [sorvi](https://github.com/rOpenGov/sorvi) package as an example.  
 
 **Development version** Reserve the master branch for a fully tested version: validate your
 package with R build and check before submitting material to the
@@ -36,17 +40,14 @@ build report of your package will be publicly visible also in the
 [Travis site](https://travis-ci.org/rOpenGov/sorvi) if you have set up
 the travis scripts (see below).  
 
-**Release version** The authors are recommended to submit a release version of the package to [CRAN](http://cran.r-project.org/submit.html). After CRAN release, add URL.CRAN field to your DESCRIPTION file to ensure the CRAN link will be added to the automatically generated [project table](http://ropengov.github.io/projects/) at the rOpenGov site.
+**Release version** The authors are recommended to submit a release version of the package to [CRAN](http://cran.r-project.org/submit.html). After CRAN release, add URLCRAN field to your [DESCRIPTION](https://github.com/rOpenGov/sorvi/blob/master/DESCRIPTION) file to ensure the CRAN link will be added to the [project table](http://ropengov.github.io/projects/).
 
 
 
 Package development workflow
 -----------------------------------
 
-We will add more on the rOpenGov package development workflow later. Overall, we follow the [rOpenSci guidelines](https://github.com/ropensci/rOpenSci/wiki/rOpenSci-Workflow-Document) but applied to the rOpenGov site.  
-
-The public can send [issues and bug reports]((https://github.com/ropengov/sorvi/issues)), [pull requests](https://github.com/louhos/sorvi/) etc. through Github. 
-
+Overall, we follow the [rOpenSci guidelines](https://github.com/ropensci/rOpenSci/wiki/rOpenSci-Workflow-Document). The public can send [issues and bug reports]((https://github.com/ropengov/sorvi/issues)), [pull requests](https://github.com/louhos/sorvi/) etc. through Github. 
 
 
 Automated build reports (Travis)
@@ -68,7 +69,7 @@ Include working examples in the documentation. These work also as a poor man's u
 Authorship
 ----------------------
 
-The lead author takes care that the co-author and contributors are properly acknowledged. Active developers with responsibilities of parts of the package, or significant input during development, can assume Co-authorship; smaller input can be credited with a Contributor title. The authorship should be listed in at least DESCRIPTION file as: Author Name <ropengov@gmail.com>. Here we can use either the main author's personal email or the closed rOpenGov developer list address. The DESCRIPTION file can optionally have Co-author and Contributor fields. The individual functions in Roxygen docs can list different maintainers per each function, and it is also recommended to list ropengov website as contact point: @author Author Name <author.email@email.it www: http://github.com/ropengov/packagename and also here the author email can be replaced by ropengov@gmail.com. It is advisable to list authorship also elsewhere, for instance in the vignettes and other tutorials.
+The lead author takes care that the co-author and contributors are properly acknowledged. Active developers with responsibilities of parts of the package, or significant input during development, can assume Co-authorship; smaller input can be credited with a Contributor title. The DESCRIPTION file can optionally have Co-author and Contributor fields. The individual functions in Roxygen docs can list different maintainers per each function. It is advisable to list authorship also elsewhere, for instance in the vignettes and other tutorials.
 
 
 Network traffic statistics
@@ -100,7 +101,7 @@ Package formatting
 1. Cite relevant methods and packages throughout package documentation
 1. Avoid duplicating functionality available in other packages.
 1. Use INCLUDE instead of DEPENDS for packages that provide functions purely for internal use 
-
+1. Make a reproducible tutorial, preferably with Rmarkdown
 
 Related material
 -----------------
