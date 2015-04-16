@@ -1,8 +1,8 @@
 # Writing a blog post
 
 1. .Rmd posti kansioon _Rmdposts
-2. ajoin komennon kansion juuressa ./_knitposts.R
-3. ajoin uudestaan "rake site:run_dev" ja postaus näkyi kuvinen päivineen 
+2. ajoin komennon kansion juuressa `./_knitposts.R`
+3. ajoin uudestaan `rake site:run_dev` ja postaus näkyi kuvinen päivineen 
 4. "rake site:publish" Joonan ohjeiden kohdan 8 mukaisesti muutokset vielä site-development branchiin
 
 ## Example post
