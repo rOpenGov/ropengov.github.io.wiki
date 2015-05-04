@@ -42,4 +42,6 @@
     [jekyll-gh]: https://github.com/mojombo/jekyll
     [jekyll]:    http://jekyllrb.com
 
+### Redistributing blog post in social media
 
+**Do not forget `#rstats`-hastag!**
