@@ -22,6 +22,8 @@ git checkout site-development
 ```
 bundle install
 ```
+(if install does not pass, try running `bundle update` before googlin further)
+
 5 - Add/edit content.  
 6 - Test the site locally in [[development mode|Running the site locally]]  
 ```
